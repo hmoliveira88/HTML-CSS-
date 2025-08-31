@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+     <title>Inserindo vídeo e áudio</title>
+     <meta charset="UTF8" />
+    </head>
+    <body>
+      <!--
+        Elemento Audio
+        AUTOPLAY: Inicia o audio automaticamente.
+        CONTROLS: Com este atributo, o navegador mostra os controlos de reprodução.
+        LOOP: Se espicificado, o audio repete automaticamente.
+        MUTED: Se espicificado, o audio inicializado é silenciado.
+        PRELOAD: Para arquivos grandes. Possui 3 valores.
+        NONE: O audio não será pré-carregado.
+        AUTO: Carrega o audio todo antes da execução.
+        METADATA: Carrega apenas metadados do arquivo.
+        SRC: URL do audio que será icorporado no documento, local ou remoto.
+
+        Elemento Video
+        AUTOPLAY: Inicia o video automaticamente.
+        CONTROLS: Com este atributo, o navegador mostra os controlos de reprodução.
+        LOOP: Se espicificado, o video repete automaticamente.
+        WiDTH: Largura do video.
+        HEIGHT: Atura do video.
+        MUTED: Se espicificado, o video inicializado é silenciado.
+        PRELOAD: Para arquivos grandes. Possui 3 valores.
+        NONE: O video não será pré-carregado.
+        AUTO: Carrega o video todo antes da execução.
+        METADATA: Carrega apenas metadados do arquivo.
+        POSTER: Imagem do video (Thumbnail)
+        SRC: URL do audio que será icorporado no documento, local ou remoto.
+        -->  
+      <audio src="assets/media/epic-cinematic-trailer-205909.mp3"  
+      autoplay 
+      controls 
+      loop
+      muted>
+     </audio>
+      <hr style="margin: 20px 0;">
+      <video src="assets/istockphoto-1875076041-640_adpp_is.mp4" 
+      autoplay 
+      controls 
+      loop 
+      poster="assets/media/Volvo-V90_Cross_Country-2017-1280-0422222.jpg" 
+      ></video>
+    </body>
+</html>

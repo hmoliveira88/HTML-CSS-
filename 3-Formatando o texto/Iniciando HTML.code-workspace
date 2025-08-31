@@ -1,0 +1,16 @@
+{
+    "folders": [
+        {
+            "path": ".."
+        },
+        {
+            "path": "../../Revisão"
+        },
+        {
+            "path": "../../Iniciando no CSS"
+        }
+    ],
+    "settings": {
+        "liveServer.settings.multiRootWorkspaceName": "Revisão"
+    }
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criando um Formulário</title>
+    <style>
+        form {
+            display: flex;
+            justify-content: flex-start;
+            align-items: flex-start;
+            flex-wrap: wrap;
+
+        }
+
+        form div {
+            width: 100%;
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <form action="/register.php">
+        <div>
+            <label for="name">Nome:</label>
+            <input type="text" name="name" placeholder="Nome" required />
+        </div>
+        <div>
+            <label for="email">Email:</label>
+            <input type="email" name="email" placeholder="Email" required />
+        </div>
+        <div>
+            <label for="password">Password:</label>
+            <input type="password" name="password" placeholder="Password" required />
+        </div>
+        <button type="submit">Registar</button>
+    </form>
+</body>
+
+</html>

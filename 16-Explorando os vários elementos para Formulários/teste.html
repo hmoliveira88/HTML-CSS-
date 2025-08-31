@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explorando os vários elementos para formulários</title>
+    <style>
+      section {
+        border-bottom: 1px solid black;
+        padding: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Exporando os vários elementos para formulários</h1>
+      </header>
+      <section>
+        <header>
+          <h2>Input</h2>
+        </header>
+        <label for="primeiro-nome">Primeiro nome:</label>
+        <input
+          id="primeiro nome"
+          name="primeiro-nome"
+          placeholder="Insira o primeiro nome"
+        />
+      </section>
+      <section>
+        <header>
+          <h2>Select</h2>
+        </header>
+        <label for="cars">Escolhe um carro:</label>
+        <select name="cars" id="cars">
+          <option value="Volvo">Volvo</option>
+          <option value="Audi">Audi</option>
+          <option value="Mercedes-Benz">Mercedes-Benz</option>
+          <option value="Tesla">Tesla</option>
+        </select>
+      </section>
+      <section>
+        <header>
+          <h2>Multiple Select</h2>
+        </header>
+        <label for="cars">Escolhe vários carros:</label>
+        <select name="cars" id="cars" size="1" multiple>
+          <option value="Volvo">Volvo</option>
+          <option value="Audi">Audi</option>
+          <option value="Mercedes-Benz">Mercedes-Benz</option>
+          <option value="Tesla">Tesla</option>
+        </select>
+      </section>
+      <section>
+        <header>
+          <h2>Text Area</h2>
+        </header>
+        <textarea cols="30" rows="5">Isto é uma text area</textarea>
+      </section>
+      <section>
+        <header>
+          <h2>Field set</h2>
+        </header>
+        <form action="example.html"></form>
+        <fieldset>
+          <legend>Utilizador</legend>
+          <label for="primeiro-nome">Primeiro nome:</label>
+          <input
+            type="text"
+            id="primeiro nome"
+            name="primeiro-nome"
+            placeholder="Insira o primeiro nome"
+          />
+          <label for="segundo-nome">Segundo nome:</label>
+          <input
+            type="text"
+            id="segundo nome"
+            name="segundo-nome"
+            placeholder="Insira o segundo nome"
+          />
+        </fieldset>
+        <fieldset>
+          <legend>Alterar password</legend>
+          <label for="password">Nova password:</label>
+          <input
+            type="password"
+            id="pssword"
+            name="password"
+            placeholder="Insira a sua password"
+          />
+          <label for="ConfirmPassword">Confirme a sua password:</label>
+          <input
+            type="password"
+            id="confirmPassword"
+            name="confirmPassword"
+            placeholder="Confirme a sua password"
+          />
+        </fieldset>
+        <br /><br />
+        <button type="submit">Submeter</button>
+      </section>
+      <section>
+        <header>
+          <h2>Datalist</h2>
+        </header>
+        <label for="Escolhe um browser da lista"
+          >Escolhe um browser da lista:</label
+        >
+        <input list="browser" type="text" id="browsers" name="browsers" />
+        <datalist id="browser">
+          <option value="Edge">Edge</option>
+          <option value="Firefox">Firefox</option>
+          <option value="Chrome">Chrome</option>
+          <option value="Opera">Opera</option>
+          <option value="Safari">Safari</option>
+        </datalist>
+      </section>
+    </main>
+  </body>
+</html>

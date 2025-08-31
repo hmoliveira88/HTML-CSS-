@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="eng">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorando os vários tipos de Input</title>
+    <style>
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        section {
+            border-bottom: 1px solid #000;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <header>
+            <h1>Explorando os vários tipos de Input</h1>
+            <!--jhgmfyum-->
+        </header>
+        <section>
+            <header>
+                <h2>Formulário</h2>
+            </header>
+            <form action="example.html">
+                <fieldset>
+                    <legend>Inputs Convencionais</legend>
+                    <label for="">Texto</label> <br />
+                    <input type="text" id="textId" placeholder="Inserir texto" name="textoName" required />
+                    <hr />
+                    <label for="">Email</label> <br />
+                    <input type="email" id="Email" placeholder="Inserir Email" name="Email" required />
+                    <hr />
+                </fieldset>
+                <fieldset>
+                    <legend> Inputs numéricos</legend>
+                    <label for="numeroName">Número</label> <br />
+                    <input type="number" id="numeroId" name="numeroName" placeholder="Insere um número"
+                        required /><br />
+                    <hr />
+
+                    <label for="telName">Número de telemóvel</label> <br />
+                    <input type="tel" id="telId" name="telName" placeholder="Insere um número de telemóvel" required />
+                    <br />
+                </fieldset>
+
+                <fieldset>
+                    <legend> Inputs de DateTime</legend>
+                    <label for="dateName">Seleciona uma data </label> <br />
+                    <input type="date" id="dateId" name="dateName" required /><br />
+                    <hr />
+                    <label for="horaName">Seleciona uma hora</label> <br>
+                    <input type="time" id="horaId" name="horaName" required />
+                    <hr />
+                    <label for="datahoraName">Seleciona uma data e hora</label> <br>
+                    <input type="datetime-local" id="dataHoraId" name="datahoraName" required /> <br>
+                    <hr />
+                    <label for="semananame">Seleciona uma semana</label> <br>
+                    <input type="week" id="semanaId" name="semananame" required> <br>
+                    <label for="mesName">Seleciona um mês</label> <br>
+                    <input type="month" id="mesId" name="mesName">
+                </fieldset>
+                <fieldset>
+                    <legend>Input de password</legend>
+                    <label for="PasswordName">Insira uma password</label> <br>
+                    <input type="password" id="passwordId" name="PasswordName" required> <br>
+                </fieldset>
+                <fieldset>
+                    <legend>Inputs de Upload</legend>
+                    <label for="MultipleFileName">Seleciona várias imagens</label> <br>
+                    <input type="file" id="multipleFileId" name="MultipleFileName" accept="image/png image/jpeg"
+                        multiple required /> <br>
+                    <hr>
+                    <label for="FileName">Seleciona uma imagem</label> <br>
+                    <input type="file" id="fileId" name="FileName" accept="imagem/png imagem/jpeg" required> <br>
+                </fieldset>
+                <fieldset>
+                    <legend>Inputs de seleção</legend>
+                    <label for="carroName">Carro</label>
+                    <input type="checkbox" id="carroId" name="carroName" value="Carro" />
+                    <label for="BicicletaName">Bicicleta</label>
+                    <input type="checkbox" id="carroId" name="BicicletaName" value="Bicicleta" />
+                    <label for="BarcoName">Barco</label>
+                    <input type="checkbox" id="BarcoId" name="BarcoName" value="Barco" />
+                    <hr>
+                    <input type="radio" id="VolvoId" name="carsName" value="Volvo" />
+                    <label for="VolvoId">Volvo</label>
+                    <input type="radio" id="MazdaId" name="carsName" value="Mazda" />
+                    <label for="MazdaId">Mazda</label>
+                    <input type="radio" id="JaguarId" name="carsName" value="Jaguar" />
+                    <label for="JaguarId">Jaguar</label>
+                </fieldset>
+                <fieldset>
+                    <legend>Outros:</legend>
+                    <label for="UrlName">Url:</label> <br>
+                    <input type="url" id="UrlId" name="UrlName" placeholder="Insere um Url" required /> <br>
+                    <hr />
+                    <label for="colorName">Seleciona uma cor</label> <br>
+                    <input type="color" id="colorId" name="colorName" required /> <br>
+                    <hr />
+                    <label for="rangeName">Seleciona um range</label> <br>
+                    <input type="range" id="rangeId" name="rangeName" required /> <br>
+                    <hr />
+                    <label for="resetName">Reset</label> <br>
+                    <input type="reset" id="resetId" name="resetName" value="Fazer Reset" required /> <br>
+                    <hr>
+                    <label for="searchName">Pesquisa</label> <br>
+                    <input type="search" id="searchId" name="searchName" required /> <br>
+                    <hr />
+                    <label for="buttonName">Botão</label> <br>
+                    <input type="button" id="buttonId" name="buttonName" value="Botão sem acção" required /> <br>
+                </fieldset>
+                <br />
+                <hr>
+
+                <input type="submit" value="Submeter" />
+            </form>
+        </section>
+    </main>
+</body>
+
+</html>

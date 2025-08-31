@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criando tabelas</title>
+    <style>
+        table {
+            border: 3px solid #000
+        }
+
+        table td {
+            border: 1px solid #000000;
+            padding: 5px;
+        }
+
+        table th {
+            background-color: #000000;
+            color: #fff;
+        }
+
+        table thead {
+            text-align: left;
+        }
+    </style>
+</head>
+
+<body>
+    <!--
+    Tabela HTML
+    -->
+    <table cellspacing="0">
+        <!--Cabeçalho da tabela-->
+        <thead>
+            <!--Linha do cabeçalho-->
+            <tr>
+                <!--Coluna do cabeçalho-->
+                <th>ID</th>
+                <th>NOME</th>
+                <th>AUTOR</th>
+                <th>DATA DE CRIAÇÃO</th>
+                <!--Fim da coluna do cabeçalho-->
+            </tr>
+            <!--Fim da linha do cabeçalho-->
+        </thead>
+        <!--Fim do cabeçalho-->
+        <!--Corpo da tabela-->
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Artigo 1</td>
+                <td>Humberto Oliveira</td>
+                <td>09/09/2024</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Artigo 2</td>
+                <td>Humberto Caricas</td>
+                <td>09/09/2024</td>
+            </tr>
+        </tbody>
+        <!--Fim do corpo da tabela-->
+        <tfoot>
+            <tr>
+                <th colspan="4">Total de artigos</th>
+            </tr>
+            <tr>
+                <td colspan="4" style="text-align: center;">2</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table {
+            border: 3px solid black;
+        }
+
+        table td,
+        table th {
+            border-bottom: 1px solid black;
+            padding: 5px;
+            ;
+        }
+
+        table th {
+            background-color: black;
+            color: white;
+        }
+
+        table thead th {
+            text-align: left;
+        }
+    </style>
+</head>
+
+<body>
+    <table cellspacing="0">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>NOME</th>
+                <th>AUTOR</th>
+                <th>DATA DE CRIAÇÃO</th>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Artigo 1</td>
+                <td>Humberto Oliveira</td>
+                <td>27/01/2025</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Artigo 2</td>
+                <td>José Manuel</td>
+                <td>29/07/2024</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th colspan="4">Total De Artigos</th>
+            </tr>
+            <tr>
+                <td colspan="4" style="text-align: center;"> 2 </td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+
+</html>
